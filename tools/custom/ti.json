@@ -1,0 +1,6 @@
+{
+  "app-name": "Suporte Sisten TI",
+  "default-settings": {
+    "verification-method": "use-temporary-password"
+  }
+}
