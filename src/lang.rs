@@ -137,6 +137,9 @@ fn resolve_lang(saved_lang: &str, locale: &str, cjk_fallback: bool) -> String {
         return "en".to_owned();
     }
     if lang.is_empty() {
+        lang = "pt-br".to_owned();
+    }
+    if lang.is_empty() {
         // zh_CN on Linux, zh-Hans-CN on mac, zh_CN_#Hans on Android
         if locale.starts_with("zh") {
             lang = (if locale.contains("tw") {
